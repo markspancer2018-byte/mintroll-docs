@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2DF096" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0E1312" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mint" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#35F59E"/>
+      <stop offset="55%" stop-color="#19C97B"/>
+      <stop offset="100%" stop-color="#099B5E"/>
+    </linearGradient>
+    <linearGradient id="mintAlt" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#26E690"/>
+      <stop offset="100%" stop-color="#0A8250"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#0E1312"/>
+  <rect width="64" height="64" rx="14" fill="url(#glow)"/>
+  <rect x="13" y="13" width="38" height="38" rx="11" fill="none" stroke="url(#mint)" stroke-width="4.2"/>
+  <path d="M17 31C20 19 31 13 43 16" fill="none" stroke="url(#mint)" stroke-width="5.2" stroke-linecap="round"/>
+  <path d="M47 33C44 45 33 51 21 48" fill="none" stroke="url(#mintAlt)" stroke-width="5.2" stroke-linecap="round"/>
+  <polygon points="32,24 40,32 32,40 24,32" fill="#F4FBF7"/>
+</svg>
