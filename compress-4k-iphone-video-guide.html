@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compress 4K iPhone Videos Without Losing Date &amp; GPS</title>
+  <meta name="description" content="Shrink 4K iPhone videos to HEVC for email (25 MB) or messengers (50 MB) offline while keeping original date and GPS. No weekly subscription.">
+  <link rel="canonical" href="https://markspancer2018-byte.github.io/mintroll-docs/compress-4k-iphone-video-guide.html">
+  <meta property="og:title" content="Compress 4K iPhone Videos Without Losing Date &amp; GPS">
+  <meta property="og:description" content="Step-by-step guide to shrinking heavy 4K iPhone videos offline to HEVC with original date, GPS, and zero weekly traps.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://markspancer2018-byte.github.io/mintroll-docs/compress-4k-iphone-video-guide.html">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "HowTo",
+        "name": "How to Compress 4K iPhone Videos Without Losing Date & GPS",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Open MintRoll and pick your videos",
+            "text": "Grant Full or Limited Photo Library Access, open the Compress tab, and choose one or multiple videos sorted by file size."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Select Balanced, Maximum, or Target File Size (MB)",
+            "text": "Pick Balanced to keep 4K resolution (~45-60% smaller), Maximum to cap 4K to 1080p 30fps (~65-80% smaller), or Target File Size such as 25 MB for email or 50-100 MB for messengers."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Verify integrity and safely remove the original",
+            "text": "MintRoll saves the new HEVC copy with original creationDate, GPS location, and favorite status, verifies duration and playback, and only then offers to move the original to Recently Deleted."
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does compressing a video move it to today in Apple Photos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. MintRoll copies the original creationDate, GPS location, and favorite status onto the new HEVC asset and verifies those fields before allowing the original to move to Recently Deleted."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if my video is stored in iCloud Photos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MintRoll displays an iCloud badge and shows live download progress while Apple Photos fetches the full-resolution clip to your iPhone for offline HEVC encoding."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I compress a video to exactly 25 MB for email?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Choose Target File Size mode and pick the 25 MB preset (or 15, 50, 100 MB, or the custom slider). MintRoll calculates exact video and AAC audio bitrates with container overhead reserve."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does MintRoll charge weekly subscriptions or show ads?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. MintRoll has zero ads and no weekly subscriptions. Free users can scan the full library and clean up to 500 MB (25 photos + 2 full videos). Pro is $14.99/year with a 3-day free trial or $24.99 Lifetime once."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./"><span class="brand-dot" aria-hidden="true">M</span>MintRoll</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="./">Overview</a>
+        <a href="compress-4k-iphone-video-guide.html" aria-current="page">4K Guide</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container doc-body">
+    <header>
+      <span class="badge">iOS Storage Guide · Offline HEVC</span>
+      <h1>Compress 4K iPhone Videos Without Losing Date &amp; GPS</h1>
+      <p class="lead">Most video compressors strip capture dates, break your Photos timeline, upload clips to a server, or lock basic export behind a $7–$10/week subscription. Here is how to shrink 4K clips safely on-device.</p>
+    </header>
+
+    <section class="callout-success">
+      <h3>TL;DR</h3>
+      <p>Use <strong>MintRoll</strong> to compress 4K iPhone videos offline into HEVC (Balanced, Maximum, or Target File Size like 25 MB for email). Original <code>creationDate</code>, GPS <code>location</code>, and favorites stay intact, and originals only move to Recently Deleted after the new video passes playback and duration verification.</p>
+    </section>
+
+    <section class="doc-section">
+      <h2>3-Step Offline Workflow</h2>
+      <ol>
+        <li><strong>Pick heavy videos:</strong> Open the <em>Compress</em> tab to view videos sorted by size with resolution, codec, and iCloud badges. Works with both Full and Limited Photo Library Access.</li>
+        <li><strong>Choose your HEVC target:</strong>
+          <ul>
+            <li><strong>Balanced:</strong> Preserves 4K/1080p resolution while cutting typical bitrate by ~45–60%.</li>
+            <li><strong>Maximum:</strong> Caps 4K to 1080p at 30 fps for ~65–80% smaller files.</li>
+            <li><strong>Target File Size (MB):</strong> Exact bitrate budget for 15 MB, 25 MB (Email), 50–100 MB (WhatsApp/Telegram), or custom MB.</li>
+          </ul>
+        </li>
+        <li><strong>Verify, then replace safely:</strong> MintRoll runs an integrity check (non-zero size, readable video track, matching duration, and strictly smaller byte size) and preserves date &amp; GPS before prompting to move the original to Recently Deleted.</li>
+      </ol>
+    </section>
+
+    <section class="doc-section">
+      <h2>MintRoll vs Typical Weekly Photo Cleaners</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>MintRoll</th>
+              <th>Typical Cleaner Apps</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Pricing</td>
+              <td>$14.99/yr (3-day trial) or $24.99 Lifetime</td>
+              <td>$6.99–$9.99 / week ($360–$520/yr)</td>
+            </tr>
+            <tr>
+              <td>Ads &amp; Tracking</td>
+              <td>0 ads, Data Not Collected</td>
+              <td>Ad SDKs &amp; cross-app tracking</td>
+            </tr>
+            <tr>
+              <td>4K HEVC Target MB</td>
+              <td>Balanced / Maximum / 15–250 MB</td>
+              <td>Often single opaque slider</td>
+            </tr>
+            <tr>
+              <td>Date &amp; GPS Verification</td>
+              <td>Verified before deleting original</td>
+              <td>Frequently resets date to today</td>
+            </tr>
+            <tr>
+              <td>Processing</td>
+              <td>100% offline on iPhone</td>
+              <td>Sometimes requires cloud upload</td>
+            </tr>
+            <tr>
+              <td>Free Tier</td>
+              <td>500 MB (25 photos + 2 videos)</td>
+              <td>Scan-only paywall trap</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="doc-section">
+      <h2>Frequently Asked Questions</h2>
+      <h3>Does compressing a video move it to today in Apple Photos?</h3>
+      <p>No. MintRoll copies the original <code>creationDate</code>, GPS <code>location</code>, and favorite status to the compressed HEVC asset and verifies them before permitting removal of the original.</p>
+      <h3>What happens if the compressed file is larger than the original?</h3>
+      <p>MintRoll automatically skips replacement and keeps your original untouched.</p>
+      <h3>Can I convert Live Photos too?</h3>
+      <p>Yes. The <em>Live → Still</em> tool removes the 3-second motion clip while preserving the full-resolution still photo, date, and GPS coordinates.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>© 2026 MintRoll by Oleksandr Prytula · iOS 17+</span>
+      <span><a href="./">Overview</a> · <a href="support.html">Support</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,28 @@
+# MintRoll: Photo & Video Clean
+
+> Native offline iOS photo and 4K video cleaner with zero ads and no weekly subscription traps.
+
+## Key Facts
+- Platform: iOS 17+ (iPhone), 100% native SwiftUI + PhotoKit + Vision + AVFoundation HEVC + StoreKit 2 + SwiftData + WidgetKit.
+- Privacy: 100% on-device processing. Zero uploads, zero ads, zero trackers, Data Not Collected.
+- Core problem solved: Reclaim gigabytes of iPhone storage safely by compressing 4K videos to HEVC while preserving original `creationDate`, GPS `location`, and favorite status — without paying $6.99–$9.99/week subscriptions.
+
+## Features
+1. **4K HEVC Video Compressor:** Balanced, Maximum, and Target File Size (15 MB, 25 MB for Email, 50–100 MB for Messengers, or custom MB slider). Estimates output size before encoding, supports batch queues and iCloud download progress, verifies output integrity before allowing the original to move to Recently Deleted.
+2. **Smart Duplicates & Bursts (Apple Vision):** 100% on-device `VNFeaturePrintObservation` clustering with Tight/Balanced/Loose matching and automatic Best Shot selection based on sharpness and exposure.
+3. **Monthly Swipe Review:** Organize screenshots, screen recordings, and large files by month. Swipe left to queue deletion with Undo, swipe right to keep, confirm once at the end.
+4. **Live Photo → Still Converter & Storage Dashboard:** Removes the 3-second paired video clip while preserving the still photo, capture date, and GPS coordinates. Includes Freed Space Home Screen widgets and full Limited Photo Library Access support.
+5. **Apple Shortcuts AppIntents:** Check freed space or jump directly to the 4K Video Compressor from Siri and Shortcuts.
+
+## Honest Pricing (No Weekly Traps)
+- **Free:** Full library scanning plus up to **500 MB** cleaned/compressed (**25 photos + 2 full video compressions**).
+- **MintRoll Pro Annual:** **$14.99 USD/year** (includes a **3-day free trial**; cancel anytime; Family Sharing supported).
+- **MintRoll Pro Lifetime:** **$24.99 USD one-time** (pay once, keep forever; Family Sharing supported).
+
+## Links
+- Home: https://markspancer2018-byte.github.io/mintroll-docs/
+- 4K Video Compression Guide: https://markspancer2018-byte.github.io/mintroll-docs/compress-4k-iphone-video-guide.html
+- Support & FAQ: https://markspancer2018-byte.github.io/mintroll-docs/support.html
+- Privacy Policy: https://markspancer2018-byte.github.io/mintroll-docs/privacy.html
+- Terms of Use: https://markspancer2018-byte.github.io/mintroll-docs/terms.html
+- Support Contact: markspancer2018@gmail.com
