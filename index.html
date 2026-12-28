@@ -80,12 +80,27 @@
     <div class="header-inner">
       <a class="brand" href="./"><img class="brand-icon" src="assets/icon-512.png" alt="" width="28" height="28">MintRoll</a>
       <div class="header-controls">
-        <nav class="nav-links" aria-label="Main navigation">
-          <a href="./" aria-current="page" data-i18n="nav.overview">Overview</a>
-          <a href="compress-4k-iphone-video-guide.html" data-i18n="nav.guide">4K Guide</a>
-          <a href="support.html" data-i18n="nav.support">Support</a>
-          <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
-          <a href="terms.html" data-i18n="nav.terms">Terms</a>
+        <nav class="site-nav" aria-label="Primary">
+          <button
+            class="menu-button"
+            type="button"
+            popovertarget="site-menu"
+            popovertargetaction="toggle"
+            aria-controls="site-menu"
+            aria-expanded="false"
+          >
+            <svg class="menu-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M2.5 4.5H13.5M2.5 8H13.5M2.5 11.5H13.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+            <span data-i18n="nav.menu">Menu</span>
+          </button>
+          <ul id="site-menu" class="site-menu" popover="auto">
+            <li><a href="./" aria-current="page" data-i18n="nav.overview">Overview</a></li>
+            <li><a href="compress-4k-iphone-video-guide.html" data-i18n="nav.guide">4K Guide</a></li>
+            <li><a href="support.html" data-i18n="nav.support">Support</a></li>
+            <li><a href="privacy.html" data-i18n="nav.privacy">Privacy</a></li>
+            <li><a href="terms.html" data-i18n="nav.terms">Terms</a></li>
+          </ul>
         </nav>
         <div class="lang-picker">
           <span id="lang-code" class="lang-code" aria-hidden="true">EN</span>
@@ -144,9 +159,9 @@
     </section>
 
     <section class="doc-section">
-      <h2 data-i18n="home.pricingTitle">Honest Pricing — No Weekly Subscriptions</h2>
-      <div class="table-wrap">
-        <table>
+      <h2 id="pricing-heading" data-i18n="home.pricingTitle">Honest Pricing — No Weekly Subscriptions</h2>
+      <div tabindex="0" role="region" aria-labelledby="pricing-heading" class="table-wrap">
+        <table class="responsive-table pricing-table" style="--label-2: 'Price'; --label-3: 'What You Get';">
           <thead>
             <tr>
               <th data-i18n="home.thPlan">Plan</th>
@@ -156,17 +171,17 @@
           </thead>
           <tbody>
             <tr>
-              <td><strong data-i18n="home.planFree">Free Tier</strong></td>
+              <th scope="row" data-i18n="home.planFree">Free Tier</th>
               <td data-i18n="home.planFreePrice">$0</td>
               <td data-i18n="home.planFreeDesc">Full scan + clean/compress up to 500 MB (25 photos + 2 full video compressions)</td>
             </tr>
             <tr>
-              <td><strong data-i18n="home.planAnnual">Pro Annual</strong></td>
+              <th scope="row" data-i18n="home.planAnnual">Pro Annual</th>
               <td data-i18n="home.planAnnualPrice">$14.99 / year</td>
               <td data-i18n="home.planAnnualDesc">3-day free trial, unlimited compression &amp; cleanup, Family Sharing</td>
             </tr>
             <tr>
-              <td><strong data-i18n="home.planLife">Pro Lifetime</strong></td>
+              <th scope="row" data-i18n="home.planLife">Pro Lifetime</th>
               <td data-i18n="home.planLifePrice">$24.99 once</td>
               <td data-i18n="home.planLifeDesc">Pay once, keep forever, unlimited offline tools, Family Sharing</td>
             </tr>

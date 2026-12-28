@@ -20,8 +20,15 @@
 
   const langSelect = document.getElementById("lang-select");
   const langCodeBadge = document.getElementById("lang-code");
+  const siteHeader = document.querySelector(".site-header");
+  const headerInner = document.querySelector(".header-inner");
+  const siteMenu = document.getElementById("site-menu");
+  const menuButton = document.querySelector(".menu-button");
+  const responsiveTables = Array.from(document.querySelectorAll("table.responsive-table"));
+  const supportsPopover = Object.hasOwn(HTMLElement.prototype, "popover");
   const dict = window.MINTROLL_I18N || {};
   const translatableNodes = Array.from(document.querySelectorAll("[data-i18n]"));
+  let lastCollapsedWidth = 0;
 
   for (const node of translatableNodes) {
     if (!Object.hasOwn(node.dataset, "en")) {
@@ -31,6 +38,68 @@
 
   const pageTitleKey = document.body?.dataset?.pageTitle || "";
   const defaultTitle = document.title;
+
+  function syncTableLabels() {
+    for (const table of responsiveTables) {
+      const headers = Array.from(table.querySelectorAll("thead th"));
+      headers.forEach((th, index) => {
+        const label = (th.textContent || "").trim();
+        if (label) {
+          table.style.setProperty(`--label-${index + 1}`, JSON.stringify(label));
+        }
+      });
+    }
+  }
+
+  function setFallbackMenuOpen(isOpen) {
+    if (!siteMenu) return;
+    siteMenu.classList.toggle(":popover-open", isOpen);
+    menuButton?.setAttribute("aria-expanded", String(isOpen));
+  }
+
+  function syncNavLayout(force = false) {
+    if (!siteHeader || !headerInner || !siteMenu) return;
+    const isWide = siteHeader.classList.contains("is-wide");
+    const headerWidth = headerInner.clientWidth;
+    if (!force && !isWide && headerWidth <= lastCollapsedWidth) return;
+
+    const wasOpen = supportsPopover
+      ? siteMenu.matches(":popover-open")
+      : siteMenu.classList.contains(":popover-open");
+
+    siteHeader.classList.add("is-measuring");
+    siteHeader.classList.add("is-wide");
+    siteMenu.removeAttribute("popover");
+    siteMenu.classList.remove(":popover-open");
+
+    const fits = headerInner.scrollWidth <= headerInner.clientWidth + 1;
+
+    if (fits) {
+      menuButton?.setAttribute("aria-expanded", "false");
+      lastCollapsedWidth = 0;
+    } else {
+      siteHeader.classList.remove("is-wide");
+      siteMenu.setAttribute("popover", "auto");
+      lastCollapsedWidth = headerWidth;
+      if (wasOpen) {
+        if (supportsPopover) {
+          try {
+            siteMenu.showPopover();
+          } catch {
+            // Ignore if popover cannot be shown in current state
+          }
+        } else {
+          setFallbackMenuOpen(true);
+        }
+      } else {
+        menuButton?.setAttribute("aria-expanded", "false");
+      }
+    }
+
+    requestAnimationFrame(() => {
+      siteHeader.classList.remove("is-measuring");
+    });
+  }
 
   function normalizeLang(raw) {
     if (!raw || typeof raw !== "string") return null;
@@ -93,6 +162,9 @@
       }
     }
 
+    syncTableLabels();
+    syncNavLayout(true);
+
     if (persist) {
       try {
         localStorage.setItem(LANG_KEY, safeLang);
@@ -102,7 +174,38 @@
     }
   }
 
+  if (supportsPopover && siteMenu) {
+    siteMenu.addEventListener("toggle", (event) => {
+      menuButton?.setAttribute("aria-expanded", String(event.newState === "open"));
+    });
+  } else if (menuButton && siteMenu) {
+    menuButton.addEventListener("click", () => {
+      if (siteHeader?.classList.contains("is-wide")) return;
+      const willOpen = !siteMenu.classList.contains(":popover-open");
+      setFallbackMenuOpen(willOpen);
+    });
+    document.addEventListener("click", (event) => {
+      if (!siteMenu.classList.contains(":popover-open")) return;
+      if (!siteMenu.contains(event.target) && !menuButton.contains(event.target)) {
+        setFallbackMenuOpen(false);
+      }
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && siteMenu.classList.contains(":popover-open")) {
+        setFallbackMenuOpen(false);
+        menuButton.focus();
+      }
+    });
+  }
+
   applyLang(resolveInitialLang(), false);
+
+  if (typeof ResizeObserver === "function" && siteHeader && siteMenu) {
+    const ro = new ResizeObserver(() => syncNavLayout(false));
+    ro.observe(siteHeader);
+    ro.observe(siteMenu);
+  }
+  document.fonts?.ready?.then(() => syncNavLayout(true));
 
   langSelect?.addEventListener("change", (event) => {
     const chosen = normalizeLang(event.target.value) || "en";
