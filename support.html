@@ -72,56 +72,82 @@
   }
   </script>
 </head>
-<body>
+<body data-page-title="page.supportTitle">
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="./"><img class="brand-icon" src="assets/icon-512.png" alt="" width="28" height="28">MintRoll</a>
-      <nav class="nav-links" aria-label="Main navigation">
-        <a href="./">Overview</a>
-        <a href="compress-4k-iphone-video-guide.html">4K Guide</a>
-        <a href="support.html" aria-current="page">Support</a>
-        <a href="privacy.html">Privacy</a>
-        <a href="terms.html">Terms</a>
-      </nav>
+      <div class="header-controls">
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="./" data-i18n="nav.overview">Overview</a>
+          <a href="compress-4k-iphone-video-guide.html" data-i18n="nav.guide">4K Guide</a>
+          <a href="support.html" aria-current="page" data-i18n="nav.support">Support</a>
+          <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+          <a href="terms.html" data-i18n="nav.terms">Terms</a>
+        </nav>
+        <div class="lang-picker">
+          <span id="lang-code" class="lang-code" aria-hidden="true">EN</span>
+          <svg class="lang-chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+            <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <select id="lang-select" class="lang-select" aria-label="Language">
+            <option value="en">EN • English</option>
+            <option value="uk">UK • Українська</option>
+            <option value="de">DE • Deutsch</option>
+            <option value="es">ES • Español</option>
+            <option value="fr">FR • Français</option>
+            <option value="it">IT • Italiano</option>
+            <option value="pl">PL • Polski</option>
+            <option value="pt">PT • Português</option>
+            <option value="nl">NL • Nederlands</option>
+            <option value="tr">TR • Türkçe</option>
+            <option value="ja">JA • 日本語</option>
+            <option value="ko">KO • 한국어</option>
+            <option value="zh-Hans">ZH • 简体中文</option>
+            <option value="zh-Hant">TW • 繁體中文</option>
+          </select>
+        </div>
+      </div>
     </div>
   </header>
 
   <main class="container doc-body">
     <header>
-      <span class="badge">Help Center</span>
-      <h1>Support &amp; FAQ</h1>
-      <p class="lead">Need help with MintRoll? Check the answers below or email <a href="mailto:markspancer2018@gmail.com">markspancer2018@gmail.com</a>.</p>
+      <span class="badge" data-i18n="support.badge">Help Center</span>
+      <h1 data-i18n="support.h1">Support &amp; FAQ</h1>
+      <p class="lead"><span data-i18n="support.leadPrefix">Need help with MintRoll? Check the answers below or email</span> <a href="mailto:markspancer2018@gmail.com">markspancer2018@gmail.com</a>.</p>
     </header>
 
     <section class="doc-section">
-      <h2>Popular Guide</h2>
-      <p><a href="compress-4k-iphone-video-guide.html">How to Compress 4K iPhone Videos Without Losing Date &amp; GPS →</a></p>
+      <h2 data-i18n="support.popularTitle">Popular Guide</h2>
+      <p><a href="compress-4k-iphone-video-guide.html" data-i18n="support.popularLink">How to Compress 4K iPhone Videos Without Losing Date &amp; GPS →</a></p>
     </section>
 
     <section class="doc-section">
-      <h2>Frequently Asked Questions</h2>
-      <h3>How does Limited Photo Library Access work?</h3>
-      <p>MintRoll supports Apple's Limited Access mode cleanly. You can tap <strong>Select More</strong> from the banner inside any tab to expand your selection, or grant Full Access later in iOS Settings.</p>
-      <h3>Are deleted originals gone forever?</h3>
-      <p>No. Every deleted photo or original video is moved to Apple Photos' <strong>Recently Deleted</strong> album for 30 days after a single system confirmation sheet.</p>
-      <h3>How do I restore my Pro Annual or Lifetime purchase?</h3>
-      <p>Tap <strong>Upgrade</strong> on the Home screen and press <strong>Restore Purchases</strong> (or <strong>Redeem Offer Code</strong> for promo codes).</p>
-      <h3>Does MintRoll use Shortcuts or widgets?</h3>
-      <p>Yes. Add the MintRoll Home Screen widget (Small or Medium) to track freed gigabytes, or use the built-in <em>Show Freed Space</em> and <em>Open 4K Video Compressor</em> Actions in Apple Shortcuts.</p>
+      <h2 data-i18n="support.faqTitle">Frequently Asked Questions</h2>
+      <h3 data-i18n="support.q1">How does Limited Photo Library Access work?</h3>
+      <p data-i18n="support.a1">MintRoll supports Apple's Limited Access mode cleanly. You can tap Select More from the banner inside any tab to expand your selection, or grant Full Access later in iOS Settings.</p>
+      <h3 data-i18n="support.q2">Are deleted originals gone forever?</h3>
+      <p data-i18n="support.a2">No. Every deleted photo or original video is moved to Apple Photos' Recently Deleted album for 30 days after a single system confirmation sheet.</p>
+      <h3 data-i18n="support.q3">How do I restore my Pro Annual or Lifetime purchase?</h3>
+      <p data-i18n="support.a3">Tap Upgrade on the Home screen and press Restore Purchases (or Redeem Offer Code for promo codes).</p>
+      <h3 data-i18n="support.q4">Does MintRoll use Shortcuts or widgets?</h3>
+      <p data-i18n="support.a4">Yes. Add the MintRoll Home Screen widget (Small or Medium) to track freed gigabytes, or use the built-in Show Freed Space and Open 4K Video Compressor Actions in Apple Shortcuts.</p>
     </section>
 
     <section class="doc-section">
-      <h2>Contact Developer</h2>
-      <p>Email: <a href="mailto:markspancer2018@gmail.com?subject=MintRoll%20Support">markspancer2018@gmail.com</a></p>
-      <p>Developer: Oleksandr Prytula</p>
+      <h2 data-i18n="support.contactTitle">Contact Developer</h2>
+      <p><span data-i18n="support.emailLabel">Email:</span> <a href="mailto:markspancer2018@gmail.com?subject=MintRoll%20Support">markspancer2018@gmail.com</a></p>
+      <p data-i18n="support.devLine">Developer: Oleksandr Prytula</p>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <span>© 2026 MintRoll by Oleksandr Prytula · iOS 17+</span>
-      <span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span>
+      <span data-i18n="footer.copy">© 2026 MintRoll by Oleksandr Prytula · iOS 17+</span>
+      <span><a href="privacy.html" data-i18n="nav.privacy">Privacy</a> · <a href="terms.html" data-i18n="nav.terms">Terms</a></span>
     </div>
   </footer>
+  <script src="i18n.js" defer></script>
+  <script src="site.js" defer></script>
 </body>
 </html>

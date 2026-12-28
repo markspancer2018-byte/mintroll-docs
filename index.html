@@ -75,76 +75,100 @@
   }
   </script>
 </head>
-<body>
+<body data-page-title="page.homeTitle">
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="./"><img class="brand-icon" src="assets/icon-512.png" alt="" width="28" height="28">MintRoll</a>
-      <nav class="nav-links" aria-label="Main navigation">
-        <a href="./" aria-current="page">Overview</a>
-        <a href="compress-4k-iphone-video-guide.html">4K Guide</a>
-        <a href="support.html">Support</a>
-        <a href="privacy.html">Privacy</a>
-        <a href="terms.html">Terms</a>
-      </nav>
+      <div class="header-controls">
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="./" aria-current="page" data-i18n="nav.overview">Overview</a>
+          <a href="compress-4k-iphone-video-guide.html" data-i18n="nav.guide">4K Guide</a>
+          <a href="support.html" data-i18n="nav.support">Support</a>
+          <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+          <a href="terms.html" data-i18n="nav.terms">Terms</a>
+        </nav>
+        <div class="lang-picker">
+          <span id="lang-code" class="lang-code" aria-hidden="true">EN</span>
+          <svg class="lang-chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+            <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <select id="lang-select" class="lang-select" aria-label="Language">
+            <option value="en">EN • English</option>
+            <option value="uk">UK • Українська</option>
+            <option value="de">DE • Deutsch</option>
+            <option value="es">ES • Español</option>
+            <option value="fr">FR • Français</option>
+            <option value="it">IT • Italiano</option>
+            <option value="pl">PL • Polski</option>
+            <option value="pt">PT • Português</option>
+            <option value="nl">NL • Nederlands</option>
+            <option value="tr">TR • Türkçe</option>
+            <option value="ja">JA • 日本語</option>
+            <option value="ko">KO • 한국어</option>
+            <option value="zh-Hans">ZH • 简体中文</option>
+            <option value="zh-Hant">TW • 繁體中文</option>
+          </select>
+        </div>
+      </div>
     </div>
   </header>
 
   <main class="container">
     <section class="hero">
-      <span class="badge">100% On-Device · Zero Ads · No Weekly Traps</span>
-      <h1>Compress 4K videos &amp; clean your iPhone offline</h1>
-      <p class="lead">MintRoll shrinks heavy 4K videos into crisp HEVC while keeping your original capture date and GPS location, groups similar shots with Apple Vision, and lets you swipe away clutter by month.</p>
+      <span class="badge" data-i18n="home.badge">100% On-Device · Zero Ads · No Weekly Traps</span>
+      <h1 data-i18n="home.h1">Compress 4K videos &amp; clean your iPhone offline</h1>
+      <p class="lead" data-i18n="home.lead">MintRoll shrinks heavy 4K videos into crisp HEVC while keeping your original capture date and GPS location, groups similar shots with Apple Vision, and lets you swipe away clutter by month.</p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="compress-4k-iphone-video-guide.html">Read 4K Compression Guide</a>
-        <a class="btn btn-secondary" href="support.html">Support &amp; FAQ</a>
+        <a class="btn btn-primary" href="compress-4k-iphone-video-guide.html" data-i18n="home.ctaGuide">Read 4K Compression Guide</a>
+        <a class="btn btn-secondary" href="support.html" data-i18n="home.ctaSupport">Support &amp; FAQ</a>
       </div>
     </section>
 
     <section class="grid-2" aria-label="Core features">
       <article class="card">
-        <h3>4K HEVC Video Compressor</h3>
-        <p>Pick Balanced, Maximum, or Target File Size (15, 25, 50, or 100 MB). Shows exact savings upfront, supports iCloud download progress, and verifies playable output before removing originals.</p>
+        <h3 data-i18n="home.f1Title">4K HEVC Video Compressor</h3>
+        <p data-i18n="home.f1Body">Pick Balanced, Maximum, or Target File Size (15, 25, 50, or 100 MB). Shows exact savings upfront, supports iCloud download progress, and verifies playable output before removing originals.</p>
       </article>
       <article class="card">
-        <h3>Vision Duplicates &amp; Best Shot</h3>
-        <p>On-device <code>VNFeaturePrintObservation</code> clustering with Tight, Balanced, or Loose matching and automatic Best Shot picks ranked by sharpness and exposure.</p>
+        <h3 data-i18n="home.f2Title">Vision Duplicates &amp; Best Shot</h3>
+        <p data-i18n="home.f2Body">On-device VNFeaturePrintObservation clustering with Tight, Balanced, or Loose matching and automatic Best Shot picks ranked by sharpness and exposure.</p>
       </article>
       <article class="card">
-        <h3>Monthly Swipe Review</h3>
-        <p>Flip through screenshots, screen recordings, and large files month by month. Swipe left to queue deletion with Undo, swipe right to keep, confirm once.</p>
+        <h3 data-i18n="home.f3Title">Monthly Swipe Review</h3>
+        <p data-i18n="home.f3Body">Flip through screenshots, screen recordings, and large files month by month. Swipe left to queue deletion with Undo, swipe right to keep, confirm once.</p>
       </article>
       <article class="card">
-        <h3>Live Photo → Still &amp; Widgets</h3>
-        <p>Remove the hidden 3-second video clip while keeping the full-resolution photo, date, and GPS. Track reclaimed GB on Home Screen widgets and Shortcuts.</p>
+        <h3 data-i18n="home.f4Title">Live Photo → Still &amp; Widgets</h3>
+        <p data-i18n="home.f4Body">Remove the hidden 3-second video clip while keeping the full-resolution photo, date, and GPS. Track reclaimed GB on Home Screen widgets and Shortcuts.</p>
       </article>
     </section>
 
     <section class="doc-section">
-      <h2>Honest Pricing — No Weekly Subscriptions</h2>
+      <h2 data-i18n="home.pricingTitle">Honest Pricing — No Weekly Subscriptions</h2>
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Plan</th>
-              <th>Price</th>
-              <th>What You Get</th>
+              <th data-i18n="home.thPlan">Plan</th>
+              <th data-i18n="home.thPrice">Price</th>
+              <th data-i18n="home.thWhat">What You Get</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td><strong>Free Tier</strong></td>
-              <td>$0</td>
-              <td>Full scan + clean/compress up to 500 MB (25 photos + 2 full video compressions)</td>
+              <td><strong data-i18n="home.planFree">Free Tier</strong></td>
+              <td data-i18n="home.planFreePrice">$0</td>
+              <td data-i18n="home.planFreeDesc">Full scan + clean/compress up to 500 MB (25 photos + 2 full video compressions)</td>
             </tr>
             <tr>
-              <td><strong>Pro Annual</strong></td>
-              <td>$14.99 / year</td>
-              <td>3-day free trial, unlimited compression &amp; cleanup, Family Sharing</td>
+              <td><strong data-i18n="home.planAnnual">Pro Annual</strong></td>
+              <td data-i18n="home.planAnnualPrice">$14.99 / year</td>
+              <td data-i18n="home.planAnnualDesc">3-day free trial, unlimited compression &amp; cleanup, Family Sharing</td>
             </tr>
             <tr>
-              <td><strong>Pro Lifetime</strong></td>
-              <td>$24.99 once</td>
-              <td>Pay once, keep forever, unlimited offline tools, Family Sharing</td>
+              <td><strong data-i18n="home.planLife">Pro Lifetime</strong></td>
+              <td data-i18n="home.planLifePrice">$24.99 once</td>
+              <td data-i18n="home.planLifeDesc">Pay once, keep forever, unlimited offline tools, Family Sharing</td>
             </tr>
           </tbody>
         </table>
@@ -154,9 +178,11 @@
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <span>© 2026 MintRoll by Oleksandr Prytula · iOS 17+</span>
-      <span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="mailto:markspancer2018@gmail.com">markspancer2018@gmail.com</a></span>
+      <span data-i18n="footer.copy">© 2026 MintRoll by Oleksandr Prytula · iOS 17+</span>
+      <span><a href="privacy.html" data-i18n="nav.privacy">Privacy</a> · <a href="terms.html" data-i18n="nav.terms">Terms</a> · <a href="mailto:markspancer2018@gmail.com">markspancer2018@gmail.com</a></span>
     </div>
   </footer>
+  <script src="i18n.js" defer></script>
+  <script src="site.js" defer></script>
 </body>
 </html>
