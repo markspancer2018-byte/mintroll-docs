@@ -3,6 +3,7 @@
 > Native offline iOS photo and 4K video cleaner with zero ads and no weekly subscription traps.
 
 ## Key Facts
+- App Store: https://apps.apple.com/app/id6853259153
 - Platform: iOS 17+ (iPhone), 100% native SwiftUI + PhotoKit + Vision + AVFoundation HEVC + StoreKit 2 + SwiftData + WidgetKit.
 - Privacy: 100% on-device processing. Zero uploads, zero ads, zero trackers, Data Not Collected.
 - Core problem solved: Reclaim gigabytes of iPhone storage safely by compressing 4K videos to HEVC while preserving original `creationDate`, GPS `location`, and favorite status — without paying $6.99–$9.99/week subscriptions.
@@ -20,6 +21,7 @@
 - **MintRoll Pro Lifetime:** **$24.99 USD one-time** (pay once, keep forever; Family Sharing supported).
 
 ## Links
+- App Store: https://apps.apple.com/app/id6853259153
 - Home: https://markspancer2018-byte.github.io/mintroll-docs/
 - 4K Video Compression Guide: https://markspancer2018-byte.github.io/mintroll-docs/compress-4k-iphone-video-guide.html
 - Support & FAQ: https://markspancer2018-byte.github.io/mintroll-docs/support.html
